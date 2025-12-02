@@ -1,0 +1,50 @@
+body {
+    background-color: #add8e6; /* világoskék */
+    margin: 0;
+    font-family: sans-serif;
+}
+
+#keret {
+    background-color: white;
+    width: 800px;
+    padding: 10px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+main {
+    margin-top: 20px;
+}
+
+article {
+    border-bottom: 1px solid gray;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+header {
+    text-align: center;
+}
+
+h1 {
+    margin-top: 0;
+}
+
+input, textarea, label {
+    display: block;
+    width: 100%;
+}
+
+input, textarea {
+    margin-bottom: 10px;
+}
+
+.datum {
+    color: gray;
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+#cim {
+    margin-bottom: 0;
+}
